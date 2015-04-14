@@ -12,3 +12,8 @@ Run Instructions
 * Choose server
 * Choose IMAP or POP connection
 * Enjoy the text file results of new vocab
+
+Future Work
+-----------
+* Complete 'set preferences' window (menu > edit > options) [include another language?]
+* Display dynamic script messages (e.g., words found and/or "Would you like to delete these emails...") within the main GUI frame (latter is currently in command window)
