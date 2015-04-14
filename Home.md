@@ -17,3 +17,4 @@ Future Work
 -----------
 * Complete 'set preferences' window (menu > edit > options) [include another language?]
 * Display dynamic script messages (e.g., words found and/or "Would you like to delete these emails...") within the main GUI frame (latter is currently in command window)
+* The 'quit' option under Menu > File, is operational; Remove 'save' and 'open' since they don't apply.
